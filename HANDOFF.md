@@ -565,6 +565,7 @@ never "Dad" (Chase's ask, 2026-10-23). The real app always asks for the PIN.
   HRD-9's browser case now clocks in Travis (Cody is on the clock in the seed, so his row only
   offers "Clock out"); its assertions are unchanged.
 ## In progress
+- Dec 7 (Dependabot sweep): PR #73 (ts-mls 1.6.4 to 2.0.0) fails because 2.0 removed the state and message encode/decode functions the chat wraps, so it is a migration (saved group states on phones, vendored bundle), not a bump. Dependabot now skips ts-mls majors; #73 is closed. Next step, only if Chase wants it: a spec for the ts-mls 2.0 migration.
 
 - Demo hints (2026-11-23, Chase's ask), `docs/product/SPEC-DEMO-HINTS.md`, on `claude/project-thread-wc5ywq`,
   not committed yet. Done: the demo's names screen is the crew app's ("Who are you?", Travis K. first);
