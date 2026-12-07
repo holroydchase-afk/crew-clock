@@ -8,6 +8,11 @@ updates:
     # Bump ts-mls instead; it brings its own curves version.
     ignore:
       - dependency-name: "@noble/curves"
+      # ts-mls 2.0 (Dec 7) removed encodeGroupState/decodeGroupState, encode/decodeMlsMessage,
+      # emptyPskIndex and getCiphersuiteFromName, and moved defaultClientConfig. Moving means a
+      # chat migration plan (saved group states on phones), not a version bump.
+      - dependency-name: ts-mls
+        update-types: ["version-update:semver-major"]
     groups:
       minor-and-patch:
         update-types: [minor, patch]
